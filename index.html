@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>旅のパートナー | あなたの旅を、写真と共感で彩る</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">旅のパートナー</div>
+        <nav class="nav">
+            <a href="#about" class="nav-link">サービス</a>
+            <a href="#gallery" class="nav-link">ギャラリー</a>
+            <a href="#contact" class="nav-link">お問い合わせ</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content fade-in">
+                <h1>あなたの旅を、<br>写真と共感で彩る。</h1>
+                <a href="#about" class="cta-button">詳しく見る</a>
+            </div>
+        </section>
+
+        <section id="about" class="section about-section reveal">
+            <div class="about-grid">
+                <div class="about-item reveal-item">
+                    <i class="fas fa-camera-retro icon-large"></i>
+                    <h3>プロの視点で最高の瞬間を</h3>
+                    <p>単なる記録ではない、感情が伝わる一枚を。あなたの自然な笑顔や、旅先での感動を鮮やかに切り取ります。</p>
+                </div>
+                <div class="about-item reveal-item">
+                    <i class="fas fa-handshake icon-large"></i>
+                    <h3>心を通わせる旅の相棒</h3>
+                    <p>一人旅の不安を解消し、発見や感動を分かち合う最高の仲間。忘れられない会話と笑顔が、旅をさらに豊かにします。</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section gallery-section reveal">
+            <h2 class="section-title">ギャラリー</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal-item"><img src="image_259a67.jpg" alt="夢の吊橋の写真"></div>
+                <div class="gallery-item reveal-item"><img src="placeholder_1.jpg" alt="旅先での食事"></div>
+                <div class="gallery-item reveal-item"><img src="placeholder_2.jpg" alt="美しい街並み"></div>
+                <div class="gallery-item reveal-item"><img src="placeholder_3.jpg" alt="夕日の絶景"></div>
+                <div class="gallery-item reveal-item"><img src="placeholder_4.jpg" alt="カフェでのひととき"></div>
+                <div class="gallery-item reveal-item"><img src="placeholder_5.jpg" alt="笑顔の写真"></div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section reveal">
+            <h2 class="section-title">お問い合わせ・ご予約</h2>
+            <form id="contact-form" class="contact-form">
+                <input type="text" id="name" name="name" placeholder="お名前" required>
+                <input type="email" id="email" name="email" placeholder="メールアドレス" required>
+                <textarea id="message" name="message" rows="5" placeholder="ご相談内容" required></textarea>
+                <button type="submit" class="cta-button">送信する</button>
+            </form>
+            <div id="form-status" class="form-status-message"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 旅のパートナー. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
